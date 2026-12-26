@@ -1,7 +1,7 @@
 {
   "name": "rt4athletics-website",
   "private": true,
-  "description": "Public marketing site for RT4Athletics",
+  "description": "Public marketing site for Solis Athletics",
   "scripts": {
     "media:capture": "node scripts/capture-product-media.mjs"
   },

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Capture marketing screenshots from the local RT4Athletics V4 dashboard.
+ * Capture marketing screenshots from the local Solis Athletics V4 dashboard.
  *
  * School IDs and nav surfaces are data-driven. One pipeline, not 17 scripts.
  *
